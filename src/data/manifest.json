@@ -1,0 +1,505 @@
+{
+ "trivantage": [
+  {
+   "f": "app-preference.webp",
+   "w": 393,
+   "h": 908
+  },
+  {
+   "f": "become-customer.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "cart-screen.webp",
+   "w": 393,
+   "h": 1290
+  },
+  {
+   "f": "home-screen.webp",
+   "w": 393,
+   "h": 2311
+  },
+  {
+   "f": "login-screen-1.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "login-screen.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "pdp.webp",
+   "w": 393,
+   "h": 2304
+  },
+  {
+   "f": "profile-page.webp",
+   "w": 393,
+   "h": 1577
+  },
+  {
+   "f": "search-screen-without-recent-searches.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "shop-screen.webp",
+   "w": 394,
+   "h": 1860
+  },
+  {
+   "f": "trivantage-plus-page.webp",
+   "w": 393,
+   "h": 2126
+  }
+ ],
+ "oms": [
+  {
+   "f": "inventory-dashboard.webp",
+   "w": 1800,
+   "h": 1189
+  },
+  {
+   "f": "planing-persona.webp",
+   "w": 1440,
+   "h": 1415
+  },
+  {
+   "f": "transfer-shipment-screen.webp",
+   "w": 1800,
+   "h": 1189
+  }
+ ],
+ "adhicine": [
+  {
+   "f": "care-takers.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "create-account.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "doctors.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "home-page-1.webp",
+   "w": 393,
+   "h": 1434
+  },
+  {
+   "f": "home-page.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "login-screen.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "onboarding-screen.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "patients-1.webp",
+   "w": 393,
+   "h": 1034
+  },
+  {
+   "f": "patients.webp",
+   "w": 393,
+   "h": 933
+  },
+  {
+   "f": "qr-scaning.webp",
+   "w": 393,
+   "h": 855
+  },
+  {
+   "f": "settings.webp",
+   "w": 393,
+   "h": 1183
+  },
+  {
+   "f": "add-medicine-option-3.webp",
+   "w": 393,
+   "h": 855
+  },
+  {
+   "f": "personalozation.webp",
+   "w": 393,
+   "h": 1948
+  }
+ ],
+ "workpluss-app": [
+  {
+   "f": "create-account.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "dashboard.webp",
+   "w": 393,
+   "h": 948
+  },
+  {
+   "f": "hire-profile.webp",
+   "w": 393,
+   "h": 1656
+  },
+  {
+   "f": "home-page-1.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "home-page.webp",
+   "w": 393,
+   "h": 2185
+  },
+  {
+   "f": "job-description-page-1.webp",
+   "w": 393,
+   "h": 1057
+  },
+  {
+   "f": "job-description-page-2.webp",
+   "w": 393,
+   "h": 1311
+  },
+  {
+   "f": "job-description-page.webp",
+   "w": 393,
+   "h": 1311
+  },
+  {
+   "f": "login-screen.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "seeker-profile.webp",
+   "w": 393,
+   "h": 1704
+  },
+  {
+   "f": "subcription.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "view-volunteers.webp",
+   "w": 393,
+   "h": 971
+  },
+  {
+   "f": "wallet.webp",
+   "w": 393,
+   "h": 936
+  }
+ ],
+ "workpluss-web": [
+  {
+   "f": "home-page.webp",
+   "w": 1440,
+   "h": 8357
+  },
+  {
+   "f": "job-provider.webp",
+   "w": 1440,
+   "h": 9521
+  }
+ ],
+ "bse": [
+  {
+   "f": "home-page-v2.webp",
+   "w": 1440,
+   "h": 8710
+  },
+  {
+   "f": "about-us-page.webp",
+   "w": 1440,
+   "h": 5386
+  }
+ ],
+ "ddf-kiosk": [
+  {
+   "f": "add-boarding-pass.webp",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "f": "passport-scan.webp",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "f": "scan-successfull.webp",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "f": "shopping-limit-exceed.webp",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "f": "start-screen.webp",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "f": "steb-bag.webp",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "f": "view-passport.webp",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "f": "steb-bag-added.webp",
+   "w": 1080,
+   "h": 1920
+  }
+ ],
+ "ddf-web": [
+  {
+   "f": "home-page.webp",
+   "w": 1440,
+   "h": 7221
+  }
+ ],
+ "nanba": [
+  {
+   "f": "applications-1.webp",
+   "w": 393,
+   "h": 916
+  },
+  {
+   "f": "applications.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "home-screen.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "job-description.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "login-with-number.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "login-with-email.webp",
+   "w": 393,
+   "h": 958
+  },
+  {
+   "f": "onboarding-6.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "onboarding-7.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "search-screen.webp",
+   "w": 393,
+   "h": 852
+  }
+ ],
+ "dwani": [
+  {
+   "f": "cartpage.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "course-syllabus-and-structure.webp",
+   "w": 393,
+   "h": 913
+  },
+  {
+   "f": "course-screen-1.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "course-screen.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "courses-description.webp",
+   "w": 393,
+   "h": 1143
+  },
+  {
+   "f": "forget-password-screen-phone.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "forget-password-screen.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "home-screen.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "learning-page.webp",
+   "w": 393,
+   "h": 1060
+  },
+  {
+   "f": "notification-screen.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "on-scroll-animation.webp",
+   "w": 393,
+   "h": 942
+  },
+  {
+   "f": "register-section.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "registration-screen-account.webp",
+   "w": 393,
+   "h": 957
+  },
+  {
+   "f": "registration-screen-details.webp",
+   "w": 393,
+   "h": 1158
+  },
+  {
+   "f": "registration-screen-interest.webp",
+   "w": 393,
+   "h": 973
+  },
+  {
+   "f": "reset-password-screen.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "video-lecture-online-pre-recorded.webp",
+   "w": 393,
+   "h": 913
+  },
+  {
+   "f": "welcome-screen.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "email-verification-link-pop-up.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "login-screen.webp",
+   "w": 393,
+   "h": 852
+  },
+  {
+   "f": "splash-screen.webp",
+   "w": 393,
+   "h": 852
+  }
+ ],
+ "hridham": [
+  {
+   "f": "blog-page-1.webp",
+   "w": 1440,
+   "h": 3568
+  },
+  {
+   "f": "blog-page.webp",
+   "w": 1440,
+   "h": 4066
+  },
+  {
+   "f": "cases.webp",
+   "w": 1440,
+   "h": 3169
+  },
+  {
+   "f": "contact-us.webp",
+   "w": 1440,
+   "h": 2055
+  },
+  {
+   "f": "home-page.webp",
+   "w": 1440,
+   "h": 9026
+  },
+  {
+   "f": "product-detail-page.webp",
+   "w": 1440,
+   "h": 6769
+  },
+  {
+   "f": "services-description.webp",
+   "w": 1440,
+   "h": 7929
+  },
+  {
+   "f": "about-us-page.webp",
+   "w": 1440,
+   "h": 4960
+  }
+ ],
+ "ddf-app": [
+  {
+   "f": "ddf-app-auth.webp",
+   "w": 4303,
+   "h": 1340
+  },
+  {
+   "f": "ddf-app-home.webp",
+   "w": 3000,
+   "h": 2078
+  }
+ ],
+ "gramin": [
+  {
+   "f": "gramin-board.webp",
+   "w": 4120,
+   "h": 1277
+  }
+ ],
+ "tribal": [
+  {
+   "f": "tribal-board.webp",
+   "w": 4128,
+   "h": 832
+  }
+ ]
+}

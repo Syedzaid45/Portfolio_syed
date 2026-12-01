@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Syed Abdullah Owaisi · UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Syed Abdullah Owaisi. UI/UX designer designing dashboards, mobile apps and websites for B2B and B2C brands." />
+  <meta name="theme-color" content="#EFEBE3" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='18' fill='%230B0B0C'/><text x='32' y='43' font-size='30' font-family='Arial Black,Arial' font-weight='900' text-anchor='middle' fill='%23D6FF3D'>S</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="loader" id="loader">
+    <div class="loader__top"><span>Portfolio</span><span>Syed Abdullah Owaisi</span></div>
+    <div class="loader__count"><span id="loaderNum">0</span><i>%</i></div>
+    <div class="loader__bar"><b id="loaderBar"></b></div>
+  </div>
+  <div class="curtain" id="curtain"><span id="curtainLabel"></span></div>
+  <div class="cursor" id="cursor"><span class="cursor__label"></span></div>
+  <header class="nav" id="nav">
+    <a href="#/" class="nav__id" data-go="top"><img src="/syed.webp" alt="" width="46" height="46" /><span><b>Syed Abdullah Owaisi</b><small>Nanded, Maharashtra, India</small></span></a>
+    <nav class="nav__links">
+      <a href="#/" data-go="work">Work</a>
+      <a href="#/" data-go="about">About</a>
+      <a href="#/" data-go="experience">Experience</a>
+      <a href="#/" data-go="contact" class="nav__cta">Let’s talk</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+  </header>
+  <div class="menu" id="menu">
+    <a href="#/" data-go="work">Work</a>
+    <a href="#/" data-go="about">About</a>
+    <a href="#/" data-go="experience">Experience</a>
+    <a href="#/" data-go="contact">Contact</a>
+  </div>
+  <main id="app"></main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
